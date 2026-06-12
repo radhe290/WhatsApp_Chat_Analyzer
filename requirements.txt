@@ -5,3 +5,7 @@ urlextract
 wordcloud
 pandas
 emoji
+vaderSentiment
+deep-translator
+transformers
+torch
